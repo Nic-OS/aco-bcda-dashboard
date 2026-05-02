@@ -1,0 +1,10 @@
+{
+  "name": "aco-bcda-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Interactive value-based care dashboard backed by BCDA sandbox exports or local synthetic ACO data.",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check app.js && node --check server.js"
+  }
+}
